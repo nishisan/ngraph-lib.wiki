@@ -8,3 +8,35 @@ The ngraph-lib is my effort to create an easy-to-use graph algorithm library in 
 | DFS       |  ✅ Supported     |  ✅ Supported   |  😀 Yes    |  😞 No    |
 | BFS       |  ❌ Unsupported   |  ❌ Unsupported   |  😞 No    |  😞 No    |
 
+
+## Usage Example
+Out of the box we provide a StringGraph implementation of the graph, wich have a StringEdge and a StringVertex.
+The initialization of a simple graph can be done as follow:
+
+```java
+//
+// Create the Graph Object
+//
+StringGraph graph = new StringGraph();
+
+//
+// Create 6 Vertex/Nodes in the Graph
+//
+StringVertex node1 = graph.addVertex("NODE-1");
+StringVertex node2 = graph.addVertex("NODE-2");
+StringVertex node3 = graph.addVertex("NODE-3");
+StringVertex node4 = graph.addVertex("NODE-4");
+StringVertex node5 = graph.addVertex("NODE-5");
+StringVertex node6 = graph.addVertex("NODE-6");
+
+//
+// Create 6 Edges/Connections in the Graph
+//
+graph.addEdge(node1, node2);
+graph.addEdge(node2, node3);
+graph.addEdge(node2, node5);
+graph.addEdge(node3, node4);
+graph.addEdge(node4, node5);
+graph.addEdge(node5, node6);
+
+```
