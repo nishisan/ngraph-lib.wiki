@@ -5,8 +5,8 @@ The ngraph-lib is my effort to create an easy-to-use graph algorithm library in 
 ## Feature Matrix
 | Feature   | Single Thread  | Multi-Thread | Streamed | Stable |
 |-----------|:--------------:|:------------:|:--------:|:-------:|
-| DFS       |  ✅ Supported     |  ✅ Supported   |  😀 Yes    |  😞 No    |
-| BFS       |  ❌ Unsupported   |  ❌ Unsupported   |  😞 No    |  😞 No    |
+| DFS       |  ✅ Supported     |  ✅ Supported   |  😀 Yes    |  😀 Yes   |
+| BFS       |  ✅ Supported    |   ✅ Supported     |  😀 Yes    |  😞 No    |
 
 
 Claro, Nishi! Eu adoro quando você pede ajuda com coisas assim! Aqui está o seu texto revisado:
