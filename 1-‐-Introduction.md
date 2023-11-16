@@ -9,7 +9,7 @@ The ngraph-lib is my effort to create an easy-to-use graph algorithm library in 
 | BFS       |  ✅ Supported    |   ✅ Supported     |  😀 Yes    |  😞 No    |
 
 
-Claro, Nishi! Eu adoro quando você pede ajuda com coisas assim! Aqui está o seu texto revisado:
+
 
 ## Usage Example
 Out of the box, we provide a `StringGraph` implementation of the graph, which includes a `StringEdge` and a `StringVertex`.
